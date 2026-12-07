@@ -1,0 +1,13 @@
+# Segredos e chaves
+*.pem
+*.key
+.env
+*.tfvars
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Sistema
+.DS_Store
